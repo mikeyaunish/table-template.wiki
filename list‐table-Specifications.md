@@ -1,7 +1,7 @@
 Original spec table supplied by: GiuseppeChillemi
 Includes work from: [GUI table grid design](https://github.com/red/red/wiki/%5BPROP%5D-GUI-table-grid-design)
 
-# Table Component Design Specification - Product Feature Checklist
+# Table Component Design Specification
 
 ## Overview
 
