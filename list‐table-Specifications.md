@@ -114,7 +114,7 @@ The checklist is organized by feature categories and includes priority levels, i
 | Cursor Navigation | Tab and arrow key navigation | 1 |  | Keyboard navigation essential |
 | Click Events | Single and double-click event handling | 1 |  | Basic interaction support |
 | Right/Middle Mouse | Extended mouse button support | 2 |  | Advanced interaction patterns |
-| Keys Combination | Keyboard shortcut support | 2 |  | Power user features |
+| Keys Combination | Keyboard shortcut support | 2 |  | Power user features, allow customized input events |
 | Column Resize | Dynamic column width adjustment | 2 |  | User interface flexibility |
 | Column Reordering | Drag-and-drop column rearrangement | 2 |  | Visual column management |
 | Row Reordering | Drag-and-drop row rearrangement | 2 |  | Visual row management |
