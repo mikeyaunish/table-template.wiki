@@ -1,3 +1,4 @@
+
 Original spec table supplied by: GiuseppeChillemi
 Includes work from: [GUI table grid design](https://github.com/red/red/wiki/%5BPROP%5D-GUI-table-grid-design)
 
@@ -13,16 +14,17 @@ The checklist is organized by feature categories and includes priority levels, i
 
 | Feature Name | Description | Priority | Status | Notes/Dependencies |
 |--------------|-------------|----------|--------|-------------------|
-| Text Tables (CSV-style) | Traditional tabular data display with parallel text columns | 1 |  | String/number display, headers, sorting, editing |
+| Text Tables (CSV-style) | Traditional tabular data display with parallel text columns | 1 | Complete | String/number display, headers, sorting, editing |
 | Mixed Data Tables | Tables supporting rich content beyond simple text | 2 |  | Icons, images, custom renderers, interactive elements |
-| 2D Tables | Tables with both row and column headers | 2 |  | Bidirectional sorting, row headings |
+| 2D Tables | Tables with both row and column headers | 2 | Complete | With row headings |
+| Sorting		| Sort by column and rows																				| 3   |          |Bidirectional sorting
 | Spreadsheets | Advanced table functionality with formulas and linking | 3 |  | Cell references, formulas, charts, merging |
 | Document-like Tables | Complex tables with advanced layout capabilities | 3 |  | Cell spanning, vertical text flow, diagonal headers |
 | Database Forms | Single-row database record displays | 2 |  | DB integration, infinite data support |
-| Grid Layouts | Rectangular grid-based component placement | 2 |  | N×M division, component spanning, dynamic management |
+| Grid Layouts | Rectangular grid-based component placement | 2 | Complete | N×M division, component spanning, dynamic management via Red blocks |
 | Nested Tables | Tables containing other tables as cells | 3 |  | Hierarchical data, complex relationships |
-| Master-Detail Tables | Expandable rows with nested detail grids | 2 |  | AG Grid master-detail functionality |
-| Hierarchical Data | Tree-like data structures with expand/collapse | 2 |  | Parent-child relationships, grouping |
+| Master-Detail Tables | Expandable rows with nested detail grids | 3 |  | AG Grid master-detail functionality |
+| Hierarchical Data | Tree-like data structures with expand/collapse | 3 |  | Parent-child relationships, grouping |
 
 ### Core Rendering Features
 
@@ -45,25 +47,35 @@ The checklist is organized by feature categories and includes priority levels, i
 
 | Feature Name | Description | Priority | Status | Notes/Dependencies |
 |--------------|-------------|----------|--------|-------------------|
-| Column Headings | Header row with column titles | 1 |  | Basic header support implemented |
-| Column Hiding | Show/hide specific columns | 1 |  | User-configurable column visibility |
+| Column Headings | Header row with column titles | 1 | Complete | Basic header support implemented |
+| Column Hiding | Show/hide specific columns | 1 | Complete | User-configurable column visibility |
 | Separators | Controllable column & row separators | 1 |  | Customizable styling support |
-| Scrolling | Integrated or external scroll support | 1 |  | Handles large datasets |
-| Pinned Elements | Fixed columns/rows unaffected by scrolling | 2 |  | Requires layout coordination |
+| Scrolling | Integrated or external scroll support | 1 |  Complete | Handles large datasets |
+| Pinned Elements | Fixed columns/rows unaffected by scrolling | 2 | Complete | Requires layout coordination |
 | Cell Spanning | Multi-column and multi-row cell support | 2 |  | Complex layout requirements |
 | Column Groups | Named groups with automatic spanning | 3 |  | Multi-line header support |
-| Position Keeping | Maintain scroll position when opening grid | 1 |  | Important for user experience |
+| Position Keeping | Maintain scroll position when opening grid | 1 | In Progress | Important for user experience. Focus not yet working. |
 | Auto Height Rows | Dynamic row height adjustment | 2 |  | Content-based height calculation |
-| Column Resizing | User-adjustable column widths | 2 |  | Drag-to-resize functionality |
-| Row Resizing | User-adjustable row heights | 2 |  | Drag-to-resize functionality |
-| Column Auto-sizing | Automatic column width calculation | 2 |  | Content-based sizing |
-| Responsive Layout | Adaptive layout for different screen sizes | 2 |  | Mobile-friendly design |
+| Column Resizing | User-adjustable column widths | 2 | Complete | Drag-to-resize functionality |
+| Row Resizing | User-adjustable row heights | 2 | Complete  | Drag-to-resize functionality |
+| Column Auto-sizing | Automatic column width calculation | 2 | Complete | Content-based sizing |
+| Responsive Layout | Adaptive layout for different screen sizes | 2 | N/A | Mobile-friendly design |
 
 ### Editing and Data Management
 
 | Feature Name | Description | Priority | Status | Notes/Dependencies |
 |--------------|-------------|----------|--------|-------------------|
-| Cell Editing | In-place cell content editing | 1 |  | Basic editing functionality |
+| Cell Editing | In-place cell content editing | 1 | In Progress | Basic editing functionality |
+| |- Move to Next Cell      |  | Complete | Tab             |
+| |- Move to Previous Cell  |  | Complete | Shift + Tab     |
+| |- Edit Active Cell       |  | Complete | F2              |
+| |- Complete Cell Entry    |  | Complete | Enter           |
+| |- Cancel Cell Entry      |  | Complete | Esc             |
+| |- Select Entire Row      |  | Planned | Shift + Space   |
+| |- Select Entire Column   |  | Planned | Ctrl + Space    |
+| |- Delete Cell Contents   |  | Complete | Delete          |
+| |- Insert Cells           |  | Planned | Ctrl + Shift + (+)|
+| |- Delete Cells           |  | Planned | Ctrl + (-)        |
 | Mode Switching | Editable and read-only modes with runtime switching | 1 |  | Dynamic mode changes |
 | Input Validation | Type-based and user-provided validators | 2 |  | Validation framework needed |
 | Validation Feedback | Hint text for invalid inputs | 2 |  | User-friendly error handling |
