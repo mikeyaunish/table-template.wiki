@@ -38,10 +38,10 @@ The checklist is organized by feature categories and includes priority levels, i
 | Style Override | Replaceable cell styling (face, gob, virtual) | 2 |  | Flexible styling system required |
 | Auto Cell Coloring | Dynamic cell/row coloring based on values | 1 |  | Function-based rendering like LIST-VIEW |
 | Sub Face/Cell Drawing | Foundation for sub-face drawing capabilities | 3 |  | Rebol2 compatibility feature |
-| Markdown Rendering | In-cell markdown support for rich text | 2 |  | AG Grid markdown component integration |
-| HTML Rendering | Safe HTML content rendering in cells | 2 |  | Sanitized HTML support |
-| Custom Cell Components | User-defined cell renderer components | 2 |  | Component-based rendering system |
-| Cell Templates | Reusable cell rendering templates | 2 |  | Template system for consistent rendering |
+| Markdown Rendering | In-cell markdown support for rich text | 3 |  | AG Grid markdown component integration |
+| HTML Rendering | Safe HTML content rendering in cells | 3 |  | Sanitized HTML support |
+| Custom Cell Components | User-defined cell renderer components | 3 |  | Component-based rendering system |
+| Cell Templates | Reusable cell rendering templates | 3 |  | Template system for consistent rendering |
 
 ### Layout and Structure Features
 
@@ -66,21 +66,11 @@ The checklist is organized by feature categories and includes priority levels, i
 | Feature Name | Description | Priority | Status | Notes/Dependencies |
 |--------------|-------------|----------|--------|-------------------|
 | Cell Editing | In-place cell content editing | 1 | In Progress | Basic editing functionality |
-| |- Move to Next Cell      |  | Complete | Tab             |
-| |- Move to Previous Cell  |  | Complete | Shift + Tab     |
-| |- Edit Active Cell       |  | Complete | F2              |
-| |- Complete Cell Entry    |  | Complete | Enter           |
-| |- Cancel Cell Entry      |  | Complete | Esc             |
-| |- Select Entire Row      |  | Planned | Shift + Space   |
-| |- Select Entire Column   |  | Planned | Ctrl + Space    |
-| |- Delete Cell Contents   |  | Complete | Delete          |
-| |- Insert Cells           |  | Planned | Ctrl + Shift + (+)|
-| |- Delete Cells           |  | Planned | Ctrl + (-)        |
 | Mode Switching | Editable and read-only modes with runtime switching | 1 |  | Dynamic mode changes |
 | Input Validation | Type-based and user-provided validators | 2 |  | Validation framework needed |
 | Validation Feedback | Hint text for invalid inputs | 2 |  | User-friendly error handling |
 | Read Only Columns | Non-editable column configuration | 1 |  | Column-level edit control |
-| Insert/Delete Rows | Add/remove rows dynamically | 1 |  | Row management essential |
+| Insert/Delete Rows | Add/remove rows dynamically | 1 | Complete | Row management essential |
 | Insert/Delete Columns | Add/remove columns dynamically | 2 |  | Column management system |
 | Jump to Edit Cell | Navigate to specific cell for editing | 2 |  | Cell addressing system required |
 | Cell Functions Bridge | External data integration via context system | 2 |  | Context: data, row, column, value, extra, result |
@@ -111,10 +101,21 @@ The checklist is organized by feature categories and includes priority levels, i
 
 | Feature Name | Description | Priority | Status | Notes/Dependencies |
 |--------------|-------------|----------|--------|-------------------|
-| Cursor Navigation | Tab and arrow key navigation | 1 |  | Keyboard navigation essential |
-| Click Events | Single and double-click event handling | 1 |  | Basic interaction support |
-| Right/Middle Mouse | Extended mouse button support | 2 |  | Advanced interaction patterns |
-| Keys Combination | Keyboard shortcut support | 2 |  | Power user features, allow customized input events |
+| Cursor Navigation | Tab and arrow key navigation | 1 | In Progress | Keyboard navigation essential |
+| Click Events | Single and double-click event handling | 1 | Complete | Basic interaction support |
+| Right/Middle Mouse | Extended mouse button support | 2 | Planned | Advanced interaction patterns |
+| Spreadsheet like keyboard support| ACTIONS |  | In Progress | |
+| |- Move to Next Cell      |  | Complete | Tab             |
+| |- Move to Previous Cell  |  | Complete | Shift + Tab     |
+| |- Edit Active Cell       |  | Complete | F2              |
+| |- Complete Cell Entry    |  | Complete | Enter           |
+| |- Cancel Cell Entry      |  | Complete | Esc             |
+| |- Select Entire Row      |  | Planned | Shift + Space   |
+| |- Select Entire Column   |  | Planned | Ctrl + Space    |
+| |- Delete Cell Contents   |  | Complete | Delete          |
+| |- Insert Cells           |  | Planned | Ctrl + Shift + (+)|
+| |- Delete Cells           |  | Planned | Ctrl + (-)        |
+| Keys Combination | Keyboard shortcut support | 2 | In Progress | Power user features, allow customized input events |
 | Column Resize | Dynamic column width adjustment | 2 |  | User interface flexibility |
 | Column Reordering | Drag-and-drop column rearrangement | 2 |  | Visual column management |
 | Row Reordering | Drag-and-drop row rearrangement | 2 |  | Visual row management |
@@ -124,8 +125,8 @@ The checklist is organized by feature categories and includes priority levels, i
 | Row Selection | Full row selection modes | 2 |  | Single/multiple row selection |
 | Column Selection | Full column selection modes | 2 |  | Single/multiple column selection |
 | Range Selection | Rectangular area selection | 2 |  | Multi-cell area selection |
-| Copy/Paste | Cell content copying and pasting | 2 |  | Clipboard integration |
-| Context Menus | Right-click context menus | 2 |  | Contextual actions |
+| Copy/Paste | Cell content copying and pasting | 2 | Complete | Clipboard integration |
+| Context Menus | Right-click context menus | 2 | Complete | Contextual actions |
 | Tooltips | Hover information display | 2 |  | Additional information display |
 
 ### Data Integration and Performance
